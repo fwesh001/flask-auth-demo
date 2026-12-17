@@ -1,2 +1,10 @@
-__pycache__
-flask-env
+__pycache__/
+*.py[cod]
+flask-env/
+.venv/
+.env
+instance/
+*.db
+*.sqlite
+*.sqlite3
+.idea/
